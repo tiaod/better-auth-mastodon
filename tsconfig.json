@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    // 文件布局
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // 模块设置
+    "module": "nodenext",
+    "target": "es2022",
+    "moduleResolution": "nodenext",
+    "lib": ["es2022", "dom"],
+    "types": ["node"],
+
+    // 输出设置
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // 严格类型检查
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitReturns": true,
+    "noImplicitOverride": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+
+    // 其他设置
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "examples"]
+}

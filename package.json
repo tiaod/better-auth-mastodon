@@ -1,0 +1,42 @@
+{
+  "name": "better-auth-mastodon",
+  "version": "1.0.0",
+  "description": "Better Auth 的 Mastodon OAuth 登录插件",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "better-auth",
+    "mastodon",
+    "oauth",
+    "authentication",
+    "plugin"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./client": {
+      "import": "./dist/mastodon-plugin/client.js",
+      "types": "./dist/mastodon-plugin/client.d.ts"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "better-auth": "^1.5.5",
+    "typescript": "^5.9.3",
+    "zod": "^4.3.6"
+  },
+  "peerDependencies": {
+    "better-auth": ">=1.0.0"
+  }
+}
